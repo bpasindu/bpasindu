@@ -24,8 +24,8 @@ Here you’ll find my university projects, personal experiments, and things I’
 ## 🔗 Connect With Me
 
 - 🌐 Portfolio: **https://pasindubuddhima.me**
-- 💼 LinkedIn: *(add your LinkedIn link here)*
-- 📧 Email: *(add if you want it public)*
+- 💼 LinkedIn: *www.linkedin.com/in/pasindu-buddhima-b51564343*
+- 📧 Email: *passbudd@gmail.com*
 
 ---
 
