@@ -76,7 +76,7 @@ Here are some of my public projects you can explore:
 
 ![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=bpasindu&theme=github-dark)
 
-![Pasindu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=bpasindu&show_icons=true&theme=dark)
+[![GitHub Streak](https://streak-stats.demolab.com?user=bpasindu&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bpasindu&layout=compact&theme=dark)
 
